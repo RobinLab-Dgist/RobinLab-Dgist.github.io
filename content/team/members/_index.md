@@ -37,7 +37,7 @@ sections:
             </div>
           </div>
           <div class="robin-member-group">
-            <h3>Undergraduate Interns <span class="robin-group-count">10</span></h3>
+            <h3>Interns <span class="robin-group-count">10</span></h3>
             <div class="robin-member-grid robin-member-grid-undergraduate">
               <article class="robin-member-card"><img src="/images/members/jun-hyeok-lee.jpg" alt="Junhyeok Lee"><h4><a class="robin-member-name-link" href="/team/members/jun-hyeok-lee/">Junhyeok Lee</a></h4><p>Undergraduate Intern · 2026 Spring</p><a class="robin-member-email" href="mailto:leejh9396@dgist.ac.kr">leejh9396@dgist.ac.kr</a></article>
               <article class="robin-member-card"><img src="/images/members/jae-seong-hwang.jpg" alt="Jaeseong Hwang"><h4><a class="robin-member-name-link" href="/team/members/jae-seong-hwang/">Jaeseong Hwang</a></h4><p>Undergraduate Intern · 2026 Summer</p><a class="robin-member-email" href="mailto:hjs3169@dgist.ac.kr">hjs3169@dgist.ac.kr</a></article>
