@@ -14,10 +14,9 @@ sections:
             <h1>Lab Members</h1>
           </div>
           <div class="robin-member-group">
-            <h3>Ph.D. Students <span class="robin-group-count">10</span></h3>
+            <h3>Ph.D. Students <span class="robin-group-count">08</span></h3>
             <div class="robin-member-grid">
               <article class="robin-member-card"><img src="/images/members/chan-mi-park.jpg" alt="Chanmi Park"><h4>Chanmi Park</h4><p>Ph.D. Student · 2027 Spring</p></article>
-              <article class="robin-member-card"><img src="/images/members/eun-ji-ha.jpg" alt="Eunji Ha"><h4>Eunji Ha</h4><p>Part-time Ph.D. Student · 2027 Spring</p></article>
               <article class="robin-member-card"><img src="/images/members/ui-seong-shin.jpg" alt="Uiseong Shin"><h4><a class="robin-member-name-link" href="/team/members/ui-seong-shin/">Uiseong Shin</a></h4><p>Integrated Ph.D. Student · 2027 Spring</p><a class="robin-member-email" href="mailto:tlsdmltjd52@gmail.com">tlsdmltjd52@gmail.com</a></article>
               <article class="robin-member-card"><img src="/images/members/young-chan-shim.jpg" alt="Youngchan Shim"><h4><a class="robin-member-name-link" href="/team/members/young-chan-shim/">Youngchan Shim</a></h4><p>Integrated Ph.D. Student · 2027 Spring</p><a class="robin-member-email" href="mailto:david532498@gmail.com">david532498@gmail.com</a></article>
               <article class="robin-member-card"><img src="/images/members/min-jae-kim.jpg" alt="Minjae Kim"><h4><a class="robin-member-name-link" href="https://mjkim001130.github.io/">Minjae Kim</a></h4><p>Integrated Ph.D. Student · 2027 Spring</p><a class="robin-member-email" href="mailto:mjkim00@yonsei.ac.kr">mjkim00@yonsei.ac.kr</a></article>
@@ -25,16 +24,16 @@ sections:
               <article class="robin-member-card"><img src="/images/members/chi-hun-yu.jpg" alt="Chihun Yu"><h4><a class="robin-member-name-link" href="/team/members/chi-hun-yu/">Chihun Yu</a></h4><p>Integrated Ph.D. Student · 2027 Spring</p><a class="robin-member-email" href="mailto:ridoyu29@gmail.com">ridoyu29@gmail.com</a></article>
               <article class="robin-member-card"><img src="/images/members/sang-woo-han.jpg" alt="Sangwoo Han"><h4><a class="robin-member-name-link" href="https://soonawg.github.io/">Sangwoo Han</a></h4><p>Integrated Ph.D. Student · 2027 Spring</p><a class="robin-member-email" href="mailto:soonawg@gmail.com">soonawg@gmail.com</a></article>
               <article class="robin-member-card"><img src="/images/members/jun-han-jeong.jpg" alt="Junhan Jeong"><h4><a class="robin-member-name-link" href="/team/members/jun-han-jeong/">Junhan Jeong</a></h4><p>Integrated Ph.D. Student · 2027 Spring</p><a class="robin-member-email" href="mailto:kevin1579@naver.com">kevin1579@naver.com</a></article>
-              <article class="robin-member-card"><img src="/images/members/min-hyung-lee.jpg" alt="Minhyung Lee"><h4><a class="robin-member-name-link" href="/team/members/min-hyung-lee/">Minhyung Lee</a></h4><p>Integrated Ph.D. Student · 2027 Spring</p><a class="robin-member-email" href="mailto:fnskspdk0719@naver.com">fnskspdk0719@naver.com</a></article>
             </div>
           </div>
           <div class="robin-member-group">
-            <h3>M.S. Students <span class="robin-group-count">04</span></h3>
+            <h3>M.S. Students <span class="robin-group-count">05</span></h3>
             <div class="robin-member-grid">
               <article class="robin-member-card"><img src="/images/members/kyu-tae-lee.jpg" alt="Kyutae Lee"><h4><a class="robin-member-name-link" href="/team/members/kyu-tae-lee/">Kyutae Lee</a></h4><p>M.S. Student · 2026 Spring</p><a class="robin-member-email" href="mailto:leekyutae@dgist.ac.kr">leekyutae@dgist.ac.kr</a></article>
               <article class="robin-member-card"><img src="/images/members/yu-seong-cheon.jpg" alt="Yuseong Cheon"><h4><a class="robin-member-name-link" href="/team/members/yu-seong-cheon/">Yuseong Cheon</a></h4><p>M.S. Student · 2026 Fall</p><a class="robin-member-email" href="mailto:ys1000@dgist.ac.kr">ys1000@dgist.ac.kr</a></article>
               <article class="robin-member-card"><img src="/images/members/hwan-chul-la.jpg" alt="Hwanchul La"><h4><a class="robin-member-name-link" href="/team/members/hwan-chul-la/">Hwanchul La</a></h4><p>M.S. Student · 2026 Fall</p><a class="robin-member-email" href="mailto:hc.la@dgist.ac.kr">hc.la@dgist.ac.kr</a></article>
               <article class="robin-member-card"><img src="/images/members/joo-yun-kim.jpg" alt="JooYun Kim"><h4><a class="robin-member-name-link" href="/team/members/joo-yun-kim/">JooYun Kim</a></h4><p>M.S. Student · 2027 Spring</p><a class="robin-member-email" href="mailto:rlawndus4801@gmail.com">rlawndus4801@gmail.com</a></article>
+              <article class="robin-member-card"><img src="/images/members/min-hyung-lee.jpg" alt="Minhyung Lee"><h4><a class="robin-member-name-link" href="/team/members/min-hyung-lee/">Minhyung Lee</a></h4><p>M.S. Student · 2027 Spring</p><a class="robin-member-email" href="mailto:fnskspdk0719@naver.com">fnskspdk0719@naver.com</a></article>
             </div>
           </div>
           <div class="robin-member-group">
