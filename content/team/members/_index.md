@@ -37,11 +37,11 @@ sections:
               <article class="robin-member-card"><img src="/images/members/jun-hyeok-lee.jpg" alt="Junhyeok Lee"><h4>Junhyeok Lee</h4><p>Undergraduate Intern · 2026 Spring</p><a class="robin-member-email" href="mailto:leejh9396@dgist.ac.kr">leejh9396@dgist.ac.kr</a></article>
               <article class="robin-member-card"><img src="/images/members/jae-seong-hwang.jpg" alt="Jaeseong Hwang"><h4>Jaeseong Hwang</h4><p>Undergraduate Intern · 2026 Summer</p><a class="robin-member-email" href="mailto:hjs3169@dgist.ac.kr">hjs3169@dgist.ac.kr</a></article>
               <article class="robin-member-card"><div class="robin-member-photo-empty" aria-hidden="true"></div><h4>Suhee Park</h4><p>Undergraduate Intern · 2026 Winter</p></article>
-              <article class="robin-member-card"><div class="robin-member-photo-empty" aria-hidden="true"></div><h4>Jeongui Hwang</h4><p>Undergraduate Intern · 2026 Winter</p></article>
+              <article class="robin-member-card"><img src="/images/members/jeong-ui-hwang.jpg" alt="Jeong-Ui Hwang"><h4>Jeong-Ui Hwang</h4><p>Undergraduate Intern · 2026 Winter</p></article>
               <article class="robin-member-card"><div class="robin-member-photo-empty" aria-hidden="true"></div><h4>Gyudong Ko</h4><p>Undergraduate Intern · 2026 Winter</p></article>
-              <article class="robin-member-card"><div class="robin-member-photo-empty" aria-hidden="true"></div><h4>David Seok</h4><p>Undergraduate Intern · 2026 Winter</p></article>
-              <article class="robin-member-card"><div class="robin-member-photo-empty" aria-hidden="true"></div><h4>Minsu Jeon</h4><p>Undergraduate Intern · 2026 Winter</p></article>
-              <article class="robin-member-card"><div class="robin-member-photo-empty" aria-hidden="true"></div><h4>Yunjin Lim</h4><p>Undergraduate Intern · 2026 Winter</p></article>
+              <article class="robin-member-card"><img src="/images/members/david-seok.jpg" alt="David Seok"><h4>David Seok</h4><p>Undergraduate Intern · 2026 Winter</p></article>
+              <article class="robin-member-card"><img src="/images/members/min-soo-jeon.jpg" alt="Minsoo Jeon"><h4>Minsoo Jeon</h4><p>Undergraduate Intern · 2026 Winter</p></article>
+              <article class="robin-member-card"><img src="/images/members/yun-jin-yum.jpg" alt="Yunjin Yum"><h4>Yunjin Yum</h4><p>Undergraduate Intern · 2026 Winter</p></article>
             </div>
           </div>
           <div class="robin-member-group">
