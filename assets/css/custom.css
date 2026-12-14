@@ -3652,3 +3652,20 @@ body .robin-team-members .robin-member-card .robin-member-email {
     font-size: .6rem !important;
   }
 }
+
+/* 개인 홈페이지가 있는 멤버: 사진을 누르면 홈페이지로 */
+body .robin-team-members .robin-member-card .robin-member-photo-link {
+  display: block;
+  overflow: visible;
+  margin: 0 !important;
+  border-radius: 18px;
+}
+
+body .robin-team-members .robin-member-card .robin-member-photo-link img {
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+body .robin-team-members .robin-member-card .robin-member-photo-link:hover img {
+  box-shadow: 0 .7rem 1.4rem rgba(16, 42, 58, .16);
+  transform: translateY(-2px);
+}
