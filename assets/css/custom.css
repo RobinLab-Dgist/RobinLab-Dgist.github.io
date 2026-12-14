@@ -3567,3 +3567,10 @@ body .robin-publications .robin-pub-honor::before {
 
 .robin-deadlines-area.is-expected { margin-left:.35rem; border-color:#e2d3a8; color:#8a6d1d; }.robin-deadlines-list article.is-expected .robin-deadlines-count { color:#64748b; }
 @media (max-width:700px) { .robin-deadlines-list article { grid-template-columns:1fr; gap:.5rem; } }
+
+/* 사진이 아직 없는 멤버 카드의 빈 자리 */
+.robin-member-photo-empty {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  background: #eaf0f3;
+}
