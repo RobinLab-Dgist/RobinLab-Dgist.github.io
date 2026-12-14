@@ -12,7 +12,6 @@ sections:
           <div class="robin-page-lede">
             <p class="robin-page-kicker">ROBIN LAB RESEARCHERS</p>
             <h1>Lab Members</h1>
-            <p>Our dedicated team of M.S., Ph.D., and integrated graduate students, along with undergraduate interns, pushing the frontiers of Physical AI, teleoperation, and robot learning.</p>
           </div>
           <div class="robin-member-group">
             <h3>Ph.D. Students <span class="robin-group-count">10</span></h3>
