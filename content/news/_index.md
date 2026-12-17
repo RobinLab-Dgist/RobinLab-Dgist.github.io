@@ -5,6 +5,12 @@ summary: Official announcements and research updates from ROBIN Lab.
 
 <section class="robin-news-list robin-news-timeline">
   <article>
+    <p>2026.12 · Research</p>
+    <img class="robin-news-image" style="padding: 1rem 1.25rem" src="/images/news/iclr-logo.svg" alt="ICLR logo" loading="lazy">
+    <h2>Our paper has been accepted to ICLR 2027.</h2>
+    <p>“BARS-RL: Bimanual Articulated-object Manipulation under Resistance with Stabilization” has been accepted to ICLR 2027.</p>
+  </article>
+  <article>
     <p>2026.11 · Talk</p>
     <h2>Prof. Yongseok Lee presents in a special session at the KSME 2026 Annual Meeting.</h2>
     <p>Prof. Yongseok Lee presented “Visual-Physical Hybrid 3DGS-based Articulated Object Reconstruction and Sim-to-Real Manipulation Learning” in the Dynamics, Control and Robotics Division special session on Physical AI-based intelligent robot control at the KSME 2026 Annual Meeting (ICC Jeju, November 11). The work is co-authored with Hyesung Lee, Junhyeok Lee, and Kyutae Lee.</p>
