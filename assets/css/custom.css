@@ -3580,7 +3580,7 @@ body .robin-publications .robin-pub-honor::before {
    ══════════════════════════════════════════════════════════════════════════════ */
 body .robin-team-members .robin-member-grid,
 body .robin-team-members .robin-member-grid-undergraduate {
-  grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+  grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
   gap: 2rem 1.25rem !important;
 }
 
