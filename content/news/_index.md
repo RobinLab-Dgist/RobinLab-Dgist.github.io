@@ -38,12 +38,6 @@ summary: Official announcements and research updates from ROBIN Lab.
     <p>The fellowship provides support for AI research at DGIST through the Institute for Information &amp; Communications Technology Planning &amp; Evaluation (IITP).</p>
   </article>
   <article>
-    <p>2026.09 · People</p>
-    <div class="robin-news-people"><figure><img src="/images/members/hwan-chul-la.jpg" alt="Hwanchul La" loading="lazy"><figcaption>Hwanchul La</figcaption></figure><figure><img src="/images/members/yu-seong-cheon.jpg" alt="Yuseong Cheon" loading="lazy"><figcaption>Yuseong Cheon</figcaption></figure></div>
-    <h2>Hwanchul La and Yuseong Cheon join ROBIN Lab.</h2>
-    <p>We welcome Hwanchul La and Yuseong Cheon as new members of ROBIN Lab.</p>
-  </article>
-  <article>
     <p>2026.08 · Talk</p>
     <div class="robin-news-carousel" data-carousel style="--robin-carousel-ratio: 16 / 9">
       <div class="robin-news-carousel-track" tabindex="0" aria-label="Photos from Prof. Yongseok Lee's workshop talk"><img src="/images/news/ksme-dcr-workshop/01.jpg" alt="Prof. Yongseok Lee's talk at the KSME young researcher workshop, photo 1 of 2"><img src="/images/news/ksme-dcr-workshop/02.jpg" alt="Prof. Yongseok Lee's talk at the KSME young researcher workshop, photo 2 of 2" loading="lazy"></div>
@@ -76,21 +70,10 @@ summary: Official announcements and research updates from ROBIN Lab.
     <p>Together with the German Aerospace Center (DLR), the lab is developing a high-payload, multi-degree-of-freedom aerial manipulation platform, supported by the Ministry of Trade, Industry and Energy (MOTIE).</p>
   </article>
   <article>
-    <p>2026.06 · People</p>
-    <h2>Ten students join ROBIN Lab for a summer internship.</h2>
-    <p>Ten students joined ROBIN Lab for a summer research internship.</p>
-  </article>
-  <article>
     <p>2026.03 · Talk</p>
     <img class="robin-news-image robin-news-image--lg" src="/images/news/gist-ai-seminar.jpg" alt="Prof. Yongseok Lee giving a seminar at the GIST Graduate School of AI" loading="lazy">
     <h2>Prof. Yongseok Lee gives a seminar at the GIST Graduate School of AI.</h2>
     <p>Prof. Yongseok Lee presented “Robot Interface, Interaction, and Intelligence for Humanoid Dexterous Manipulation” at a seminar of the GIST Graduate School of AI on March 26.</p>
-  </article>
-  <article>
-    <p>2026.03 · People</p>
-    <div class="robin-news-people"><figure><img src="/images/members/kyu-tae-lee.jpg" alt="Kyutae Lee" loading="lazy"><figcaption>Kyutae Lee</figcaption></figure></div>
-    <h2>Kyutae Lee joins ROBIN Lab.</h2>
-    <p>We welcome Kyutae Lee as a new member of ROBIN Lab.</p>
   </article>
   <article>
     <p>2026.03 · DGIST</p>
