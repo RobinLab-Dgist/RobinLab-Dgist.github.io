@@ -5,6 +5,11 @@ summary: Official announcements and research updates from ROBIN Lab.
 
 <section class="robin-news-list robin-news-timeline">
   <article>
+    <p>2026.12 · Funding</p>
+    <h2>ROBIN Lab is selected for a NIPA-funded project on multi-sensory perception for fully autonomous robots.</h2>
+    <p>The project, led by DGIST, develops multi-sensory perception and sensing technology for fully autonomous robots, supported by the National IT Industry Promotion Agency (NIPA) through its Regional Hub AX Innovation Technology Development program.</p>
+  </article>
+  <article>
     <p>2026.12 · Research</p>
     <img class="robin-news-image" style="padding: 1rem 1.25rem" src="/images/news/iclr-logo.svg" alt="ICLR logo" loading="lazy">
     <h2>Our paper has been accepted to ICLR 2027.</h2>
