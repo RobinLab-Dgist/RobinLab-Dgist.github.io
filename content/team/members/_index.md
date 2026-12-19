@@ -34,7 +34,7 @@ sections:
           <div class="robin-member-group">
             <h3>Interns <span class="robin-group-count">08</span></h3>
             <div class="robin-member-grid robin-member-grid-undergraduate">
-              <article class="robin-member-card"><img src="/images/members/jun-hyeok-lee.jpg" alt="Junhyeok Lee"><h4>Junhyeok Lee</h4><p>Undergraduate Intern · 2026 Spring</p><a class="robin-member-email" href="mailto:leejh9396@dgist.ac.kr">leejh9396@dgist.ac.kr</a></article>
+              <article class="robin-member-card"><a class="robin-member-photo-link" href="https://junhyeoklee9396.github.io/" target="_blank" rel="noopener noreferrer"><img src="/images/members/jun-hyeok-lee.jpg" alt="Junhyeok Lee"></a><h4>Junhyeok Lee</h4><p>Undergraduate Intern · 2026 Spring</p><a class="robin-member-email" href="mailto:leejh9396@dgist.ac.kr">leejh9396@dgist.ac.kr</a></article>
               <article class="robin-member-card"><img src="/images/members/jae-seong-hwang.jpg" alt="Jaeseong Hwang"><h4>Jaeseong Hwang</h4><p>Undergraduate Intern · 2026 Summer</p><a class="robin-member-email" href="mailto:hjs3169@dgist.ac.kr">hjs3169@dgist.ac.kr</a></article>
               <article class="robin-member-card"><img src="/images/members/su-hee-park.jpg" alt="Suhee Park"><h4>Suhee Park</h4><p>Undergraduate Intern · 2026 Winter</p></article>
               <article class="robin-member-card"><img src="/images/members/jeong-ui-hwang.jpg" alt="Jeong-Ui Hwang"><h4>Jeong-Ui Hwang</h4><p>Undergraduate Intern · 2026 Winter</p></article>
