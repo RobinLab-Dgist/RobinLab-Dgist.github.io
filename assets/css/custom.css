@@ -3676,3 +3676,7 @@ body .robin-publications .robin-publication-authors a {
   font-weight: inherit !important;
   text-decoration: none !important;
 }
+
+body .robin-publications .robin-publication-authors a:hover {
+  color: #005b7c !important;
+}
