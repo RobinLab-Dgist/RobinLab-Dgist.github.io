@@ -3670,15 +3670,9 @@ body .robin-team-members .robin-member-card .robin-member-photo-link:hover img {
   transform: translateY(-2px);
 }
 
-/* Publications 저자 이름의 홈페이지 링크: 글자색은 그대로, 밑줄로만 표시 */
+/* Publications 저자 이름의 홈페이지 링크: 겉모습은 링크 없는 이름과 똑같이 (굵기·색 유지, 밑줄 없음) */
 body .robin-publications .robin-publication-authors a {
-  color: inherit;
-  text-decoration: underline;
-  text-decoration-color: #9db4bd;
-  text-underline-offset: .18em;
-}
-
-body .robin-publications .robin-publication-authors a:hover {
-  color: #005b7c;
-  text-decoration-color: #005b7c;
+  color: inherit !important;
+  font-weight: inherit !important;
+  text-decoration: none !important;
 }
