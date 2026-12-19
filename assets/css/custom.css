@@ -3669,3 +3669,16 @@ body .robin-team-members .robin-member-card .robin-member-photo-link:hover img {
   box-shadow: 0 .7rem 1.4rem rgba(16, 42, 58, .16);
   transform: translateY(-2px);
 }
+
+/* Publications 저자 이름의 홈페이지 링크: 글자색은 그대로, 밑줄로만 표시 */
+body .robin-publications .robin-publication-authors a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #9db4bd;
+  text-underline-offset: .18em;
+}
+
+body .robin-publications .robin-publication-authors a:hover {
+  color: #005b7c;
+  text-decoration-color: #005b7c;
+}

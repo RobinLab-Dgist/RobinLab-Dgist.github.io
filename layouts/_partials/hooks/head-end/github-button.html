@@ -211,6 +211,18 @@ document.addEventListener('DOMContentLoaded', () => {
           '$1<strong class="robin-author-highlight">$2</strong>',
         );
       });
+      // 개인 홈페이지가 있는 저자는 이름을 홈페이지로 연결 (멤버 페이지의 사진 링크와 같은 주소)
+      Object.entries({
+        'Sunhong Min': 'https://sh-min.github.io/',
+        'Minjae Kim': 'https://mjkim001130.github.io/',
+        'Sangwoo Han': 'https://soonawg.github.io/',
+        'Junhyeok Lee': 'https://junhyeoklee9396.github.io/',
+      }).forEach(([name, url]) => {
+        authorText.innerHTML = authorText.innerHTML.replace(
+          new RegExp(`(^|[^\\w.])(${name})(?!\\w)`),
+          `$1<a href="${url}" target="_blank" rel="noopener noreferrer">$2</a>`,
+        );
+      });
       // 이름 중간(성과 이름 사이)에서 줄이 바뀌지 않게 한다
       authorText.innerHTML = authorText.innerHTML.replace(/(?<!\band)(?<=[\w.\-]) (?=[A-Z])/g, '\u00A0');
     }
