@@ -5,6 +5,12 @@ summary: Official announcements and research updates from ROBIN Lab.
 
 <section class="robin-news-list robin-news-timeline">
   <article>
+    <p>2026.12 · Research</p>
+    <img class="robin-news-image" style="padding: .75rem 1rem" src="/images/news/ieee-ras-logo.webp" alt="IEEE Robotics and Automation Society logo" loading="lazy">
+    <h2>Our paper has been accepted to RA-L.</h2>
+    <p>“RORA: Realistic Object Reconstruction with Articulation” has been accepted to IEEE Robotics and Automation Letters (RA-L).</p>
+  </article>
+  <article>
     <p>2026.12 · Funding</p>
     <h2>ROBIN Lab is selected for a NIPA-funded project on multi-sensory perception for fully autonomous robots.</h2>
     <p>The project, led by DGIST, develops multi-sensory perception and sensing technology for fully autonomous robots, supported by the National IT Industry Promotion Agency (NIPA) through its Regional Hub AX Innovation Technology Development program.</p>
