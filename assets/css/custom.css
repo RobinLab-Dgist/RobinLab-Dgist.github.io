@@ -3680,3 +3680,21 @@ body .robin-publications .robin-publication-authors a {
 body .robin-publications .robin-publication-authors a:hover {
   color: #005b7c !important;
 }
+
+/* 뉴스의 학회·저널 로고: 로고마다 비율이 달라도 같은 크기의 상자에 맞춘다 */
+.robin-news-list .robin-news-image.robin-news-logo {
+  box-sizing: border-box;
+  width: 17rem;
+  height: 6.5rem;
+  max-width: 32%;
+  padding: 1rem 1.25rem;
+  object-fit: contain;
+}
+
+@media (max-width: 700px) {
+  .robin-news-list .robin-news-image.robin-news-logo {
+    width: 100%;
+    max-width: 100%;
+    height: 6.5rem;
+  }
+}

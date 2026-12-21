@@ -6,7 +6,7 @@ summary: Official announcements and research updates from ROBIN Lab.
 <section class="robin-news-list robin-news-timeline">
   <article>
     <p>2026.12 · Research</p>
-    <img class="robin-news-image" style="padding: .75rem 1rem" src="/images/news/ieee-ras-logo.webp" alt="IEEE Robotics and Automation Society logo" loading="lazy">
+    <img class="robin-news-image robin-news-logo" src="/images/news/ieee-ras-logo.webp" alt="IEEE Robotics and Automation Society logo" loading="lazy">
     <h2>Our paper has been accepted to RA-L.</h2>
     <p>“RORA: Realistic Object Reconstruction with Articulation” has been accepted to IEEE Robotics and Automation Letters (RA-L).</p>
   </article>
@@ -17,7 +17,7 @@ summary: Official announcements and research updates from ROBIN Lab.
   </article>
   <article>
     <p>2026.12 · Research</p>
-    <img class="robin-news-image" style="padding: 1rem 1.25rem" src="/images/news/iclr-logo.svg" alt="ICLR logo" loading="lazy">
+    <img class="robin-news-image robin-news-logo" src="/images/news/iclr-logo.svg" alt="ICLR logo" loading="lazy">
     <h2>Our paper has been accepted to ICLR 2027.</h2>
     <p>“BARS-RL: Bimanual Articulated-object Manipulation under Resistance with Stabilization” has been accepted to ICLR 2027.</p>
   </article>
