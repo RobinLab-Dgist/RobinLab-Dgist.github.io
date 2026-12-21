@@ -3698,3 +3698,12 @@ body .robin-publications .robin-publication-authors a:hover {
     height: 6.5rem;
   }
 }
+
+/* 지원 자료 목록의 필수 안내(외국인 지원자)는 빨간색으로 */
+body #join-at-home .robin-join-home .robin-apply-list li.robin-apply-required,
+body #join-at-home .robin-join-home .robin-apply-list li.robin-apply-required strong,
+body .robin-apply-list li.robin-apply-required,
+body .robin-apply-list li.robin-apply-required strong {
+  color: #c62828 !important;
+  -webkit-text-fill-color: #c62828 !important;
+}
