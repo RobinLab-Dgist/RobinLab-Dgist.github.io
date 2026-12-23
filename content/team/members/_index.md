@@ -16,10 +16,10 @@ sections:
           <div class="robin-member-group">
             <h3>Graduate Students <span class="robin-group-count">13</span></h3>
             <div class="robin-member-grid">
+              <article class="robin-member-card"><img src="/images/members/chan-mi-park.jpg" alt="Chanmi Park"><h4>Chanmi Park</h4><p>Ph.D. · 2027 Spring</p></article>
               <article class="robin-member-card"><img src="/images/members/kyu-tae-lee.jpg" alt="Kyutae Lee"><h4>Kyutae Lee</h4><p>M.S. · 2026 Spring</p><a class="robin-member-email" href="mailto:leekyutae@dgist.ac.kr">leekyutae@dgist.ac.kr</a></article>
               <article class="robin-member-card"><img src="/images/members/yu-seong-cheon.jpg" alt="Yuseong Cheon"><h4>Yuseong Cheon</h4><p>M.S. · 2026 Fall</p><a class="robin-member-email" href="mailto:ys1000@dgist.ac.kr">ys1000@dgist.ac.kr</a></article>
               <article class="robin-member-card"><img src="/images/members/hwan-chul-la.jpg" alt="Hwanchul La"><h4>Hwanchul La</h4><p>M.S. · 2026 Fall</p><a class="robin-member-email" href="mailto:hc.la@dgist.ac.kr">hc.la@dgist.ac.kr</a></article>
-              <article class="robin-member-card"><img src="/images/members/chan-mi-park.jpg" alt="Chanmi Park"><h4>Chanmi Park</h4><p>Ph.D. · 2027 Spring</p></article>
               <article class="robin-member-card"><img src="/images/members/ui-seong-shin.jpg" alt="Uiseong Shin"><h4>Uiseong Shin</h4><p>Integrated Ph.D. · 2027 Spring</p><a class="robin-member-email" href="mailto:tlsdmltjd52@gmail.com">tlsdmltjd52@gmail.com</a></article>
               <article class="robin-member-card"><a class="robin-member-photo-link" href="https://sh-min.github.io/" target="_blank" rel="noopener noreferrer"><img src="/images/members/sun-hong-min.jpg" alt="Sunhong Min"></a><h4>Sunhong Min</h4><p>Integrated Ph.D. · 2027 Spring</p><a class="robin-member-email" href="mailto:shmin.research@gmail.com">shmin.research@gmail.com</a></article>
               <article class="robin-member-card"><a class="robin-member-photo-link" href="https://mjkim001130.github.io/" target="_blank" rel="noopener noreferrer"><img src="/images/members/min-jae-kim.jpg" alt="Minjae Kim"></a><h4>Minjae Kim</h4><p>Integrated Ph.D. · 2027 Spring</p><a class="robin-member-email" href="mailto:mjkim00@yonsei.ac.kr">mjkim00@yonsei.ac.kr</a></article>
