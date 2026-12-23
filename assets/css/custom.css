@@ -837,6 +837,16 @@ body .hb-markdown {
   font-weight: 700 !important;
 }
 
+.robin-project-image {
+  display: block;
+  width: 100%;
+  max-width: 720px;
+  height: auto;
+  margin: 0.9rem 0 1rem;
+  border: 1px solid #c9c7bf;
+  border-radius: 6px;
+}
+
 /* ══════════════════════════════════════════════════════════════════════════════
    UNLIMITED LANDING SECTION CONTAINER WIDE OVERRIDE (상위 래퍼 조임 100% 해제)
    ══════════════════════════════════════════════════════════════════════════════ */
