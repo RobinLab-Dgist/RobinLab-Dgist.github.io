@@ -837,14 +837,38 @@ body .hb-markdown {
   font-weight: 700 !important;
 }
 
+/* 과제 사진: 뉴스 사진(.robin-news-image)과 같은 크기·배치 */
+.robin-projects-list article:has(.robin-project-image) {
+  display: flow-root;
+}
+
 .robin-project-image {
-  display: block;
-  width: 100%;
-  max-width: 720px;
+  float: right;
+  width: auto;
   height: auto;
-  margin: 0.9rem 0 1rem;
-  border: 1px solid #c9c7bf;
-  border-radius: 6px;
+  max-width: 32%;
+  max-height: 17.5rem;
+  margin: .15rem 2.5rem .5rem 1.75rem;
+  border: 1px solid #d8e0e3;
+  border-radius: 8px;
+  background: #fff;
+  object-fit: contain;
+}
+
+@media (max-width: 700px) {
+  .robin-projects-list article:has(.robin-project-image) {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .robin-project-image {
+    order: 1;
+    float: none;
+    width: 100%;
+    max-width: 100%;
+    max-height: none;
+    margin: 1rem 0 0;
+  }
 }
 
 /* ══════════════════════════════════════════════════════════════════════════════
